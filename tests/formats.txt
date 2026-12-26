@@ -1,4 +1,5 @@
-# file | video codec | audio codec | subtitle codec | subtitle file beside it
+# file | video codec | audio codec | subtitle codec | subtitle file beside it | box
+# With `box`, the subtitles draw a white box there and have no text to compare.
 h264-aac.mp4 | h264 | aac | - | -
 h264-aac.ts | h264 | aac | - | -
 hevc-ac3.mp4 | hevc | ac3 | - | -
@@ -16,3 +17,6 @@ h264-pcm_f32le.mkv | h264 | pcm_f32le | - | -
 h264-aac.mp4 | h264 | aac | ass | text.ass
 h264-aac.mp4 | h264 | aac | subrip | cp1251.srt
 h264-aac.mp4 | h264 | aac | webvtt | text.vtt
+h264-aac-pgs.mkv | h264 | aac | hdmv_pgs_subtitle | - | box
+h264-aac-dvdsub.mkv | h264 | aac | dvd_subtitle | - | box
+h264-aac-font.mkv | h264 | aac | ass | - | box
