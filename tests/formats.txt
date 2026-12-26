@@ -1,0 +1,18 @@
+# file | video codec | audio codec | subtitle codec | subtitle file beside it
+h264-aac.mp4 | h264 | aac | - | -
+h264-aac.ts | h264 | aac | - | -
+hevc-ac3.mp4 | hevc | ac3 | - | -
+hevc10-flac-ass.mkv | hevc | flac | ass | -
+h264-opus-srt.mkv | h264 | opus | subrip | -
+h264-aac-movtext.mp4 | h264 | aac | mov_text | -
+vp9-vorbis-vtt.mkv | vp9 | vorbis | webvtt-webm | -
+av1-eac3.mkv | av1 | eac3 | - | -
+h264-dts.mkv | h264 | dts | - | -
+h264-truehd.mkv | h264 | truehd | - | -
+h264-mp3.mkv | h264 | mp3 | - | -
+h264-pcm_s16le.mkv | h264 | pcm_s16le | - | -
+h264-pcm_s24le.mkv | h264 | pcm_s24le | - | -
+h264-pcm_f32le.mkv | h264 | pcm_f32le | - | -
+h264-aac.mp4 | h264 | aac | ass | text.ass
+h264-aac.mp4 | h264 | aac | subrip | cp1251.srt
+h264-aac.mp4 | h264 | aac | webvtt | text.vtt

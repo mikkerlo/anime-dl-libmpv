@@ -1,0 +1,187 @@
+{
+  "/opt/toolchain": {
+    "from": "/opt/toolchain/LICENSE.TXT",
+    "licence": "Apache-2.0 WITH LLVM-exception",
+    "says": "LLVM Exceptions to the Apache 2.0 License"
+  },
+  "/opt/toolchain/x86_64-w64-mingw32": {
+    "from": "/opt/toolchain/x86_64-w64-mingw32/share/mingw32/COPYING",
+    "licence": "ZPL-2.1 (mingw-w64)",
+    "says": "Zope Public License (ZPL) Version 2.1"
+  },
+  "src/dav1d": {
+    "from": "src/dav1d/COPYING",
+    "licence": "BSD-2-Clause",
+    "says": "Redistribution and use in source and binary forms"
+  },
+  "src/ffmpeg": {
+    "from": "src/ffmpeg/LICENSE.md",
+    "licence": "LGPL-2.1-or-later",
+    "says": "Most files in FFmpeg are under the GNU Lesser General Public License version 2.1"
+  },
+  "src/ffmpeg/libavcodec/jfdctfst.c": {
+    "from": "src/ffmpeg/libavcodec/jfdctfst.c",
+    "licence": "IJG",
+    "says": "This file is part of the Independent JPEG Group's software"
+  },
+  "src/ffmpeg/libavcodec/jfdctint_template.c": {
+    "from": "src/ffmpeg/libavcodec/jfdctint_template.c",
+    "licence": "IJG",
+    "says": "This file is part of the Independent JPEG Group's software"
+  },
+  "src/ffmpeg/libavcodec/jrevdct.c": {
+    "from": "src/ffmpeg/libavcodec/jrevdct.c",
+    "licence": "IJG",
+    "says": "This file is part of the Independent JPEG Group's software"
+  },
+  "src/freetype": {
+    "from": "src/freetype/LICENSE.TXT",
+    "licence": "FTL",
+    "says": "The FreeType License"
+  },
+  "src/freetype/src/gzip": {
+    "from": "src/freetype/src/gzip/zlib.h",
+    "licence": "Zlib",
+    "says": "provided 'as-is', without any express or implied warranty"
+  },
+  "src/fribidi": {
+    "from": "src/fribidi/COPYING",
+    "licence": "LGPL-2.1-or-later",
+    "says": "GNU LESSER GENERAL PUBLIC LICENSE Version 2.1"
+  },
+  "src/glslang": {
+    "from": "src/glslang/LICENSE.txt",
+    "licence": "BSD-3-Clause and others",
+    "says": "3-Clause BSD"
+  },
+  "src/harfbuzz": {
+    "from": "src/harfbuzz/COPYING",
+    "licence": "MIT-Modern-Variant",
+    "says": "HarfBuzz is licensed under the so-called \"Old MIT\" license"
+  },
+  "src/libass": {
+    "from": "src/libass/COPYING",
+    "licence": "ISC",
+    "says": "Permission to use, copy, modify, and/or distribute this software"
+  },
+  "src/libplacebo": {
+    "from": "src/libplacebo/LICENSE",
+    "licence": "LGPL-2.1-or-later",
+    "says": "GNU LESSER GENERAL PUBLIC LICENSE Version 2.1"
+  },
+  "src/libplacebo/3rdparty/fast_float": {
+    "from": "src/libplacebo/3rdparty/fast_float/LICENSE-MIT",
+    "licence": "MIT",
+    "says": "Permission is hereby granted, free of charge"
+  },
+  "src/mpv": {
+    "from": "src/mpv/Copyright",
+    "licence": "LGPL-2.1-or-later",
+    "says": "C source files without Copyright notice are usually licensed as LGPLv2.1+"
+  },
+  "src/shaderc": {
+    "from": "src/shaderc/LICENSE",
+    "licence": "Apache-2.0",
+    "says": "Apache License Version 2.0"
+  },
+  "src/spirv-cross": {
+    "from": "src/spirv-cross/LICENSE",
+    "licence": "Apache-2.0",
+    "says": "Apache License Version 2.0"
+  },
+  "src/spirv-headers": {
+    "from": "src/spirv-headers/LICENSE",
+    "licence": "MIT",
+    "says": "Permission is hereby granted, free of charge"
+  },
+  "src/spirv-tools": {
+    "from": "src/spirv-tools/LICENSE",
+    "licence": "Apache-2.0",
+    "says": "Apache License Version 2.0"
+  },
+  "src/uchardet": {
+    "from": "src/uchardet/COPYING",
+    "licence": "MPL-1.1 (chosen from MPL/GPL/LGPL)",
+    "says": "Mozilla Public License"
+  },
+  "src/win-iconv": {
+    "from": "src/win-iconv/readme.txt",
+    "licence": "Public-Domain",
+    "says": "public domain"
+  },
+  "src/zlib": {
+    "from": "src/zlib/LICENSE",
+    "licence": "Zlib",
+    "says": "provided 'as-is', without any express or implied warranty"
+  },
+  "work/dav1d": {
+    "from": "src/dav1d/COPYING",
+    "licence": "BSD-2-Clause",
+    "says": "Redistribution and use in source and binary forms"
+  },
+  "work/ffmpeg": {
+    "from": "src/ffmpeg/LICENSE.md",
+    "licence": "LGPL-2.1-or-later",
+    "says": "Most files in FFmpeg are under the GNU Lesser General Public License version 2.1"
+  },
+  "work/freetype": {
+    "from": "src/freetype/LICENSE.TXT",
+    "licence": "FTL",
+    "says": "The FreeType License"
+  },
+  "work/fribidi": {
+    "from": "src/fribidi/COPYING",
+    "licence": "LGPL-2.1-or-later",
+    "says": "GNU LESSER GENERAL PUBLIC LICENSE Version 2.1"
+  },
+  "work/harfbuzz": {
+    "from": "src/harfbuzz/COPYING",
+    "licence": "MIT-Modern-Variant",
+    "says": "HarfBuzz is licensed under the so-called \"Old MIT\" license"
+  },
+  "work/libass": {
+    "from": "src/libass/COPYING",
+    "licence": "ISC",
+    "says": "Permission to use, copy, modify, and/or distribute this software"
+  },
+  "work/libplacebo": {
+    "from": "src/libplacebo/LICENSE",
+    "licence": "LGPL-2.1-or-later",
+    "says": "GNU LESSER GENERAL PUBLIC LICENSE Version 2.1"
+  },
+  "work/mpv": {
+    "from": "src/mpv/Copyright",
+    "licence": "LGPL-2.1-or-later",
+    "says": "C source files without Copyright notice are usually licensed as LGPLv2.1+"
+  },
+  "work/shaderc": {
+    "from": "src/shaderc/LICENSE",
+    "licence": "Apache-2.0",
+    "says": "Apache License Version 2.0"
+  },
+  "work/shaderc/third_party/glslang": {
+    "from": "src/glslang/LICENSE.txt",
+    "licence": "BSD-3-Clause and others",
+    "says": "3-Clause BSD"
+  },
+  "work/shaderc/third_party/spirv-tools": {
+    "from": "src/spirv-tools/LICENSE",
+    "licence": "Apache-2.0",
+    "says": "Apache License Version 2.0"
+  },
+  "work/spirv-cross": {
+    "from": "src/spirv-cross/LICENSE",
+    "licence": "Apache-2.0",
+    "says": "Apache License Version 2.0"
+  },
+  "work/uchardet": {
+    "from": "src/uchardet/COPYING",
+    "licence": "MPL-1.1 (chosen from MPL/GPL/LGPL)",
+    "says": "Mozilla Public License"
+  },
+  "work/zlib": {
+    "from": "src/zlib/LICENSE",
+    "licence": "Zlib",
+    "says": "provided 'as-is', without any express or implied warranty"
+  }
+}

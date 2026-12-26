@@ -1,0 +1,28 @@
+{
+  "version": "0.42.0-1",
+  "container": "ubuntu@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09",
+  "toolchain": {
+    "name": "llvm-mingw-20261215-ucrt-ubuntu-22.04-x86_64",
+    "url": "https://github.com/mstorsjo/llvm-mingw/releases/download/20261215/llvm-mingw-20261215-ucrt-ubuntu-22.04-x86_64.tar.xz",
+    "sha256": "7f4e94c4c3a22644d55d161c15c3c0cb4aae2373a83af87e460bb8c0af7058be"
+  },
+  "maxLibraryBytes": 32000000,
+  "sources": [
+    { "name": "mpv", "version": "v0.42.0", "url": "https://github.com/mpv-player/mpv", "commit": "b0841e8c4d156b8403dc1876c4cbd9011eb583f3" },
+    { "name": "ffmpeg", "version": "n9.1", "url": "https://github.com/FFmpeg/FFmpeg", "commit": "74e4393595cf2b5857f0da925c4e0dd74ea306e5" },
+    { "name": "libplacebo", "version": "v7.387.0", "url": "https://github.com/haasn/libplacebo", "commit": "275f7dea27924cdd34ab2e6c20e448b6bc4fab65", "submodules": ["3rdparty/jinja", "3rdparty/markupsafe", "3rdparty/fast_float", "3rdparty/Vulkan-Headers"] },
+    { "name": "libass", "version": "0.17.5", "url": "https://github.com/libass/libass", "commit": "4a05d8127f525943ebf45fdc6497c9e665947f0d" },
+    { "name": "freetype", "version": "VER-2-15-0", "url": "https://github.com/freetype/freetype", "commit": "37515cf56ba3349656049edbed89ffc6f6466f2d" },
+    { "name": "fribidi", "version": "v1.0.18", "url": "https://github.com/fribidi/fribidi", "commit": "15393e4937aa95bcf865d92143735746aeb654fa" },
+    { "name": "harfbuzz", "version": "15.2.0", "url": "https://github.com/harfbuzz/harfbuzz", "commit": "ed51d202cfd0c29372d3ee056eb0dc715688a410" },
+    { "name": "dav1d", "version": "1.5.5", "url": "https://code.videolan.org/videolan/dav1d.git", "commit": "6c7bee685677fd997a431302be4fea8ea4017606" },
+    { "name": "shaderc", "version": "v2026.5", "url": "https://github.com/google/shaderc", "commit": "a990be083b48bd2357fe0c2db553ca92ac125494" },
+    { "name": "glslang", "version": "as in shaderc's DEPS", "url": "https://github.com/KhronosGroup/glslang", "commit": "d1af4663be4afac702c852479b233a93272165b9" },
+    { "name": "spirv-headers", "version": "as in shaderc's DEPS", "url": "https://github.com/KhronosGroup/SPIRV-Headers", "commit": "fb1379425b16e58dcbdda7be0f8604a7f5cdce78" },
+    { "name": "spirv-tools", "version": "as in shaderc's DEPS", "url": "https://github.com/KhronosGroup/SPIRV-Tools", "commit": "bae21b0eccf2959ae63addd37723403a30eb1070" },
+    { "name": "spirv-cross", "version": "vulkan-sdk-1.4.370.0", "url": "https://github.com/KhronosGroup/SPIRV-Cross", "commit": "9386697ee5848b5244ebd39009568822a9d915bb" },
+    { "name": "zlib", "version": "v1.4", "url": "https://github.com/madler/zlib", "commit": "99623ef7097352da7993ba614161fd6a311e046e" },
+    { "name": "uchardet", "version": "v0.0.8", "url": "https://gitlab.freedesktop.org/uchardet/uchardet.git", "commit": "ae6302a016088ad07177f86d417b20010053632b" },
+    { "name": "win-iconv", "version": "v0.0.11", "url": "https://github.com/win-iconv/win-iconv", "commit": "70a279dcfe6318bbe63e019e33b3230b55c19762" }
+  ]
+}
