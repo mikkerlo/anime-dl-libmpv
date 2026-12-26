@@ -31,7 +31,7 @@ scripts/docker.sh bash -c 'cp /opt/toolchain/LICENSE.TXT work/package/licences/t
 ( cd work/package && zip -qr "../../dist/libmpv-$VERSION-win-x64.zip" . )
 
 # Sorted and without times or owners, so the same sources give the same archive.
-tar --sort=name --mtime=@1762300800 --owner=0 --group=0 --numeric-owner --exclude=.git \
+tar --sort=name --mtime=@1762300800 --owner=0 --group=0 --numeric-owner --exclude=__pycache__ \
   -cJf "dist/libmpv-$VERSION-source.tar.xz" \
   src scripts licences tests manifest.json Dockerfile README.md RELEASE.md LICENSE .gitignore .github
 ( cd dist && sha256sum * > SHA256SUMS && cat SHA256SUMS )

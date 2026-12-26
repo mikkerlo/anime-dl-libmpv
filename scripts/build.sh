@@ -8,6 +8,8 @@ PREFIX=$ROOT/work/prefix
 HOST=x86_64-w64-mingw32
 export PKG_CONFIG_LIBDIR=$PREFIX/lib/pkgconfig PKG_CONFIG_PATH=
 export SOURCE_DATE_EPOCH=1762300800
+# Without a git folder of its own, a project would find this repository's.
+export GIT_DIR=/nonexistent
 FLAGS="-O2 -ffile-prefix-map=$ROOT=. -I$PREFIX/include"
 mkdir -p "$PREFIX" work/deps out
 
