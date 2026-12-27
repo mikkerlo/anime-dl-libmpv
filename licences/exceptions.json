@@ -1,5 +1,11 @@
 {
   "/opt/toolchain/x86_64-w64-mingw32/include/stdarg.h": {
     "why": "special exception in its header: including it doesn't put a program under the GPL"
+  },
+  "src/mpv/include/mpv/client.h": {
+    "why": "ISC, as its header says; it only mentions that a default mpv build is GPL, and this one is built with -Dgpl=false"
+  },
+  "src/mpv/osdep/mpv.rc": {
+    "why": "LGPL-2.1-or-later, as its header says; the GPL is only named in the version information of a default build"
   }
 }

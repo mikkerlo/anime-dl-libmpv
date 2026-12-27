@@ -28,7 +28,7 @@ scripts/package.sh                          # dist/
 
 - `manifest.json` pins every source by commit, and the compiler and the container by hash.
 - `scripts/config.sh` lists what goes in, with a reason for each item. Everything else is off.
-- `scripts/licences.py` reads the list of files from the compilers themselves, headers included, and fails on a GPL licence without an exception and on a file whose licence it can't tell. `licences/exceptions.json` holds the exceptions with their reasons.
+- `scripts/licences.py` reads the list of files from the compilers themselves, headers included, and fails on a GPL licence without an exception and on a file whose licence it can't tell. `licences/exceptions.json` holds the exceptions with their reasons. `licences/listings.json` says how many files each library has at least, so that a lost list fails too: after an update that really removes files, lower the number there.
 - `tests/formats.txt` lists the formats. For each one, a generated file is played on Windows, and picture, sound and subtitles have to arrive.
 
 ## Releasing

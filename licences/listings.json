@@ -1,0 +1,50 @@
+{
+  "dav1d": {
+    "atLeast": 387
+  },
+  "ffmpeg": {
+    "atLeast": 1004
+  },
+  "freetype": {
+    "atLeast": 613
+  },
+  "fribidi": {
+    "atLeast": 85
+  },
+  "glslang": {
+    "in": "shaderc"
+  },
+  "harfbuzz": {
+    "atLeast": 1099
+  },
+  "libass": {
+    "atLeast": 419
+  },
+  "libplacebo": {
+    "atLeast": 991
+  },
+  "mpv": {
+    "atLeast": 829
+  },
+  "shaderc": {
+    "atLeast": 1498
+  },
+  "spirv-cross": {
+    "atLeast": 585
+  },
+  "spirv-headers": {
+    "in": "shaderc"
+  },
+  "spirv-tools": {
+    "in": "shaderc"
+  },
+  "uchardet": {
+    "atLeast": 119
+  },
+  "win-iconv": {
+    "atLeast": 272
+  },
+  "zlib": {
+    "atLeast": 67
+  }
+}
