@@ -56,7 +56,7 @@ SPDX = re.compile(r"SPDX-License-Identifier:\s*(.+?)\s*(\*/|-->|$)", re.M)
 # version 3: "only 2.1" can't.
 SPDX_GOOD = {
     "MIT", "MIT-0", "MIT-Modern-Variant", "BSD-2-Clause", "BSD-3-Clause", "0BSD", "ISC", "Zlib", "HPND",
-    "Apache-2.0", "BSL-1.0", "FTL", "IJG", "MPL-1.1", "MPL-2.0", "ZPL-2.1", "Unicode-3.0", "Unicode-DFS-2016",
+    "Apache-2.0", "BSL-1.0", "FTL", "IJG", "MPL-2.0", "ZPL-2.1", "Unicode-3.0", "Unicode-DFS-2016",
     "CC0-1.0", "Unlicense",
     "LGPL-2.0-or-later", "LGPL-2.0+", "LGPL-2.1-or-later", "LGPL-2.1+",
     "LGPL-3.0", "LGPL-3.0-only", "LGPL-3.0-or-later", "LGPL-3.0+",
@@ -152,13 +152,20 @@ def licence_of(text):
     lines = [match.group(1) for match in SPDX.finditer(head)]
     if lines:
         # More than one line: the file has parts under each of them.
-        return from_spdx(lines[0] if len(set(lines)) == 1 else " AND ".join(f"({line})" for line in lines))
+        name = from_spdx(lines[0] if len(set(lines)) == 1 else " AND ".join(f"({line})" for line in lines))
+        rest = from_text(head)
+        return f"{name}, but its text says {rest}" if rest and "GPL" in rest and is_bad(rest) else name
+    return from_text(head)
+
+
+def from_text(head):
+    """The licence that the words at the top of a file name, or None."""
     head = plain(head)
     names = [name for name, pattern in TEXTS if pattern.search(head)]
     if not names:
         return None
     if names[0].startswith(("GPL", "LGPL")) and "Mozilla Public License" in head:
-        return "MPL-1.1 (chosen from MPL/GPL/LGPL)" if MPL_CHOICE.search(head) else "MPL and GPL"
+        return "LGPL-2.1-or-later (chosen from MPL/GPL/LGPL)" if MPL_CHOICE.search(head) else "MPL and GPL"
     # Which of the two is the file's own can't be told from the words.
     if names[0].startswith("LGPL") and "GPL" in names:
         return "LGPL and GPL"
