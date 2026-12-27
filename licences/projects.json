@@ -101,7 +101,7 @@
   },
   "src/uchardet": {
     "from": "src/uchardet/COPYING",
-    "licence": "MPL-1.1 (chosen from MPL/GPL/LGPL)",
+    "licence": "LGPL-2.1-or-later (chosen from MPL/GPL/LGPL)",
     "says": "Mozilla Public License"
   },
   "src/win-iconv": {
@@ -176,7 +176,7 @@
   },
   "work/uchardet": {
     "from": "src/uchardet/COPYING",
-    "licence": "MPL-1.1 (chosen from MPL/GPL/LGPL)",
+    "licence": "LGPL-2.1-or-later (chosen from MPL/GPL/LGPL)",
     "says": "Mozilla Public License"
   },
   "work/zlib": {

@@ -111,6 +111,14 @@ class LicenceOf(unittest.TestCase):
                      "GPL-2.0-only OR CDDL-1.0"):
             self.assertTrue(self.spdx_is_bad(name), name)
 
+    def test_mpl_1_alone_fails(self):
+        self.assertTrue(self.spdx_is_bad("MPL-1.1"))
+        self.assertEqual(licences.licence_of(TRIPLE), "LGPL-2.1-or-later (chosen from MPL/GPL/LGPL)")
+
+    def test_an_spdx_line_does_not_hide_a_gpl_text(self):
+        self.assertTrue(self.bad("// SPDX-License-Identifier: MIT\n" + PACKET_830))
+        self.assertFalse(self.bad("// SPDX-License-Identifier: LGPL-2.1-or-later\n" + LGPL_ASM))
+
     def test_every_spdx_line_counts(self):
         self.assertTrue(self.bad("// SPDX-License-Identifier: MIT\n// SPDX-License-Identifier: GPL-2.0-only\n"))
         self.assertFalse(self.bad("// SPDX-License-Identifier: MIT\n// SPDX-License-Identifier: ISC\n"))
@@ -177,6 +185,11 @@ class WholeCheck(unittest.TestCase):
         self.write("src/a/packet-830.c", PACKET_830)
         self.listing.append("../../src/a/packet-830.c")
         self.assertIn("src/a/packet-830.c: GPL", self.check())
+
+    def test_a_project_declared_under_another_licence_fails(self):
+        self.write("licences/projects.json", json.dumps(
+            {"src/a": {"from": "src/a/COPYING", "licence": "CDDL-1.0", "says": "MIT"}}))
+        self.assertIn("src/a/a.c: CDDL-1.0", self.check())
 
     def test_an_empty_listing_fails(self):
         self.listing = []
